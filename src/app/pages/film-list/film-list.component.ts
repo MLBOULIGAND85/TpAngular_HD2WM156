@@ -1,10 +1,11 @@
 import { Component } from '@angular/core';
-import {NgStyle} from '@angular/common';
+import {NgClass, NgStyle} from '@angular/common';
 
 @Component({
   selector: 'app-film-list',
   imports: [
-    NgStyle
+    NgStyle,
+    NgClass
   ],
   templateUrl: './film-list.component.html',
   styleUrl: './film-list.component.scss'
