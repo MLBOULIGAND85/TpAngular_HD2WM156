@@ -1,0 +1,14 @@
+<p>Nutella chantilly</p>
+
+<button class="uk-button uk-button-primary">Primary</button>
+
+<ul>
+  @for(person1 of persons1; track person1) {
+  <li>{{person1}}</li>
+  }
+  <li>  </li>
+  @for(person of persons; track person) {
+    <li>{{person.pseudo}} - {{person.age}} ans | Prix : {{person.price}}</li>
+  }
+</ul>
+
